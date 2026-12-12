@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lantern Labyrinth — relight the maze, find the gate</title>
+<link rel="stylesheet" href="./style.css">
+</head>
+<body>
+<main id="stage">
+  <canvas id="game" width="1280" height="720" tabindex="0"
+    aria-label="Lantern Labyrinth: a maze game. Move the lantern keeper with WASD or arrow keys, or click a corridor to walk there. Collect gate keys and embers, then reach the marked exit gate before your lantern oil runs dry."></canvas>
+  <p id="status" role="status" aria-live="polite"></p>
+</main>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
